@@ -51,3 +51,27 @@ const createStudentSummary = (student) => {
             `;
 };
 console.log(createStudentSummary(students[0]));
+
+const updateStudentScore = (student,newScore) => {
+    const updatedScore = {
+        ...student,
+        score: newScore
+    };
+    return updatedScore;
+}
+console.log(updateStudentScore(students[0],65));
+
+const addStudent = (students, student) => {
+    const addedStudent = [...students,student];
+    return addedStudent;
+};
+
+const dentstu= {
+        id: 106,
+        name: "Muhoozzi",
+        age: 155,
+        course: "Information Technology",
+        score: 08,
+        attendance: 0,
+    }
+console.log(addStudent(students, dentstu));
